@@ -1,3 +1,13 @@
+### Next release
+* Allow for service account modification by admins in fleet
+* Visual deployment builder(?)
+* Favicon
+* Config file
+* Fix the fleet legend
+* Debug logs and flag available
+* Secrets
+* Exec in container
+
 ### 1.0.1 - 4/26/2022
 * Fixes certificate issue with oidc - adds `ca-certificates` to the dockerfile
 
