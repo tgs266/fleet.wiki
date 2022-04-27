@@ -7,6 +7,7 @@
 * Debug logs and flag available
 * Secrets
 * Exec in container
+* Can I selfsubjectaccessreview
 
 ### 1.0.1 - 4/26/2022
 * Fixes certificate issue with oidc - adds `ca-certificates` to the dockerfile
