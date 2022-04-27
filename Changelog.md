@@ -1,5 +1,6 @@
 ### Next release
 * Allow for service account modification by admins in fleet ([#12](https://github.com/tgs266/fleet/pull/12))
+* Allow for role modification by admins
 * Visual deployment builder(?)
 * Favicon
 * Config file
