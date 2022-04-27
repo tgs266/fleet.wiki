@@ -1,5 +1,5 @@
 ### Next release
-* Allow for service account modification by admins in fleet
+* Allow for service account modification by admins in fleet ([#12](https://github.com/tgs266/fleet/pull/12))
 * Visual deployment builder(?)
 * Favicon
 * Config file
@@ -7,7 +7,7 @@
 * Debug logs and flag available
 * Secrets
 * Exec in container
-* Can I selfsubjectaccessreview
+* Can I selfsubjectaccessreview ([#12](https://github.com/tgs266/fleet/pull/12))
 
 ### 1.0.1 - 4/26/2022
 * Fixes certificate issue with oidc - adds `ca-certificates` to the dockerfile
