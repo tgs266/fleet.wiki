@@ -9,6 +9,7 @@
 * Secrets
 * Exec in container
 * Can I selfsubjectaccessreview ([#12](https://github.com/tgs266/fleet/pull/12))
+* common editable component ([#16](https://github.com/tgs266/fleet/issues/16))
 
 ### 1.0.1 - 4/26/2022
 * Fixes certificate issue with oidc - adds `ca-certificates` to the dockerfile
