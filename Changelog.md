@@ -6,7 +6,7 @@
 * Config file
 * Fix the fleet legend
 * Debug logs and flag available
-* Secrets
+* Secrets ([#20](https://github.com/tgs266/fleet/pull/20))
 * Exec in container
 * Can I selfsubjectaccessreview ([#12](https://github.com/tgs266/fleet/pull/12))
 * common editable component ([#16](https://github.com/tgs266/fleet/issues/16))
