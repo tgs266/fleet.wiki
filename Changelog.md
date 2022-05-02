@@ -3,6 +3,7 @@
 * Allow for role viewing and modification by admins ([#13](https://github.com/tgs266/fleet/pull/13), [#14](https://github.com/tgs266/fleet/pull/14))
 * Secrets ([#20](https://github.com/tgs266/fleet/pull/20))
 * Exec in container
+* pod logs
 * Can I selfsubjectaccessreview ([#12](https://github.com/tgs266/fleet/pull/12))
 * common editable component ([#16](https://github.com/tgs266/fleet/issues/16))
 
