@@ -1,4 +1,7 @@
 ### Next release
+* Git integration
+
+### 1.1.0 - 5/3/2022
 * Allow for service account viewing modification by admins in fleet ([#12](https://github.com/tgs266/fleet/pull/12))
 * Allow for role viewing and modification by admins ([#13](https://github.com/tgs266/fleet/pull/13), [#14](https://github.com/tgs266/fleet/pull/14))
 * Secrets ([#20](https://github.com/tgs266/fleet/pull/20))
