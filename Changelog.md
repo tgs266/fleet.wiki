@@ -1,7 +1,6 @@
 ### Roadmap
 * Helm integration
-* search through tables
-* command palette search 
+* search through tables ([#37](https://github.com/tgs266/fleet/pull/37))
 * replace metrics api with prometheus
 * proper cluster homepage - move fleet view
 * kubeconfig auth
