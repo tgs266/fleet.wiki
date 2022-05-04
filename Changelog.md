@@ -1,5 +1,11 @@
-### Next release
-* Git integration
+### Roadmap
+* Helm integration
+* search through tables
+* command palette search 
+* replace metrics api with prometheus
+* proper cluster homepage - move fleet view
+* kubeconfig auth
+* namespace context
 
 ### 1.1.0 - 5/3/2022
 * Allow for service account viewing modification by admins in fleet ([#12](https://github.com/tgs266/fleet/pull/12))
