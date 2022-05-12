@@ -2,7 +2,7 @@
 * Helm integration
 * search through tables ([#37](https://github.com/tgs266/fleet/pull/37))
 * replace metrics api with prometheus
-* proper cluster homepage - move fleet view
+* proper cluster homepage - move fleet view ([#44](https://github.com/tgs266/fleet/pull/44))
 * kubeconfig auth
 * namespace context
 * prometheus integration ([#40](https://github.com/tgs266/fleet/pull/40))
