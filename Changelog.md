@@ -7,7 +7,7 @@
 * namespace context
 * prometheus integration ([#40](https://github.com/tgs266/fleet/pull/40))
 * sidebar refactor ([#41](https://github.com/tgs266/fleet/pull/41))
-* electron integration
+* electron integration ([#50](https://github.com/tgs266/fleet/pull/50))
 
 ### 1.1.0 - 5/3/2022
 * Allow for service account viewing modification by admins in fleet ([#12](https://github.com/tgs266/fleet/pull/12))
