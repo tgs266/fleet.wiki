@@ -1,10 +1,13 @@
 ### Roadmap
 * Helm integration
-* search through tables ([#37](https://github.com/tgs266/fleet/pull/37))
 * replace metrics api with prometheus
-* proper cluster homepage - move fleet view ([#44](https://github.com/tgs266/fleet/pull/44))
-* kubeconfig auth
+* kubeconfig auth (ui)
 * namespace context
+
+### 2.0.0 - 5/14/2022
+* search through tables ([#37](https://github.com/tgs266/fleet/pull/37))
+* proper cluster homepage - move fleet view ([#44](https://github.com/tgs266/fleet/pull/44))
+* kubeconfig auth (no ui)
 * prometheus integration ([#40](https://github.com/tgs266/fleet/pull/40))
 * sidebar refactor ([#41](https://github.com/tgs266/fleet/pull/41))
 * electron integration ([#50](https://github.com/tgs266/fleet/pull/50))
