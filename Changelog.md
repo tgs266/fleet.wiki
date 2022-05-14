@@ -3,6 +3,7 @@
 * replace metrics api with prometheus
 * kubeconfig auth (ui)
 * namespace context
+* loading screen
 
 ### 2.0.0 - 5/14/2022
 * search through tables ([#37](https://github.com/tgs266/fleet/pull/37))
